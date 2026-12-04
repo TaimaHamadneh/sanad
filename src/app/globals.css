@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Sanad palette: calm deep teal, white, soft mint; coral only for danger. */
+@theme {
+  --color-field: #0b3f3a;
+  --color-field-deep: #082f2b;
+  --color-on-field: #f2fbf8;
+  --color-on-field-muted: #b9d9d2;
+  --color-wall: #eef4f1;
+  --color-bot: #ffffff;
+  --color-me: #d4f2e3;
+  --color-ink: #14211e;
+  --color-ink-muted: #4f625d;
+  --color-accent: #0e6b61;
+  --color-accent-strong: #0a5a51;
+  --color-line: #d5e2dd;
+  --color-coral: #c2412d;
+  --color-focus: #ffd27a;
+  --font-sans: var(--font-arabic), Tahoma, sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--color-field);
+    color: var(--color-on-field);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes bubble-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes typing-dot {
+  50% {
+    opacity: 0.25;
+  }
+}
+@utility animate-bubble {
+  animation: bubble-in 0.25s ease-out;
+}
+@utility animate-typing {
+  animation: typing-dot 1s infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-bubble,
+  .animate-typing {
+    animation: none;
+  }
+}
