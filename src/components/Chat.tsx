@@ -5,6 +5,7 @@ import { START } from "@/flow/content";
 import { turnFor, turnForAnalysis } from "@/flow/engine";
 import { classifyByKeywords } from "@/flow/keywords";
 import type { Bubble, MessageKind, NodeId, Option, Turn } from "@/flow/types";
+import { SanadMark } from "./SanadMark";
 
 type Item = { id: number; from: "bot" | "me" | "system"; text: string; tone?: Bubble["tone"] };
 
@@ -100,20 +101,8 @@ export function Chat({ analyze = keywordAnalyze }: ChatProps) {
   return (
     <div className="relative flex h-full flex-col overflow-hidden bg-wall text-ink">
       <header className="flex items-center gap-3 border-b border-line bg-bot px-4 py-3">
-        <span aria-hidden="true" className="grid size-10 shrink-0 place-items-center rounded-full bg-accent">
-          <svg
-            width="22"
-            height="22"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="#fff"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z" />
-            <path d="M9 12l2 2 4-4" />
-          </svg>
+        <span aria-hidden="true" className="grid size-10 shrink-0 place-items-center rounded-full bg-brand">
+          <SanadMark size={26} hand="#ffffff" person="#d4f2e3" />
         </span>
         <div className="min-w-0">
           <h2 className="text-base font-bold">سند</h2>

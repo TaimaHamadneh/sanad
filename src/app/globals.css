@@ -1,18 +1,20 @@
 @import "tailwindcss";
 
-/* Sanad palette: calm deep teal, white, soft mint; coral only for danger. */
+/* Sanad palette: navy for strength, teal for safety, soft mint; coral only for danger.
+   --color-brand is for the logo only: it is too light for text on white. */
 @theme {
-  --color-field: #0b3f3a;
-  --color-field-deep: #082f2b;
+  --color-field: #1e3a5f;
+  --color-field-deep: #152b47;
   --color-on-field: #f2fbf8;
-  --color-on-field-muted: #b9d9d2;
+  --color-on-field-muted: #c9d8e4;
   --color-wall: #eef4f1;
   --color-bot: #ffffff;
   --color-me: #d4f2e3;
   --color-ink: #14211e;
   --color-ink-muted: #4f625d;
-  --color-accent: #0e6b61;
-  --color-accent-strong: #0a5a51;
+  --color-brand: #2f9e8f;
+  --color-accent: #1f7a6e;
+  --color-accent-strong: #18665c;
   --color-line: #d5e2dd;
   --color-coral: #c2412d;
   --color-focus: #ffd27a;
